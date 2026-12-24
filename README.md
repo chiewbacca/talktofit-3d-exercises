@@ -1,3 +1,5 @@
+> **Note:** This is a copy of [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) (MIT licence). The upstream GitHub workflow files were moved to `.github/workflows-upstream/`, where they do nothing, because they only publish the upstream's GitHub Pages demo and releases.
+
 <div align="center">
 
 <img src="docs/images/logo.png" alt="TalktoFit" width="260" />
